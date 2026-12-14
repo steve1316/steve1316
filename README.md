@@ -144,11 +144,11 @@
   <summary><strong>&#9889; Recent GitHub Activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#36](https://github.com/steve1316/ok-ba-english/pull/36) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-2. ℹ️ Labeled PR [#36](https://github.com/steve1316/ok-ba-english/pull/36) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-3. ℹ️ Labeled PR [#36](https://github.com/steve1316/ok-ba-english/pull/36) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-4. 💪 Opened PR [#36](https://github.com/steve1316/ok-ba-english/pull/36) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-5. ℹ️ Assigned PR [#36](https://github.com/steve1316/ok-ba-english/pull/36) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
+1. 🎉 Merged PR [#43](https://github.com/steve1316/ok-gf2-english/pull/43) in [steve1316/ok-gf2-english](https://github.com/steve1316/ok-gf2-english)
+2. ℹ️ Labeled PR [#43](https://github.com/steve1316/ok-gf2-english/pull/43) in [steve1316/ok-gf2-english](https://github.com/steve1316/ok-gf2-english)
+3. ℹ️ Assigned PR [#43](https://github.com/steve1316/ok-gf2-english/pull/43) in [steve1316/ok-gf2-english](https://github.com/steve1316/ok-gf2-english)
+4. 🎉 Merged PR [#42](https://github.com/steve1316/ok-gf2-english/pull/42) in [steve1316/ok-gf2-english](https://github.com/steve1316/ok-gf2-english)
+5. ℹ️ Labeled PR [#42](https://github.com/steve1316/ok-gf2-english/pull/42) in [steve1316/ok-gf2-english](https://github.com/steve1316/ok-gf2-english)
 <!--END_SECTION:activity-->
 
 </details>
