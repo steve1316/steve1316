@@ -144,11 +144,11 @@
   <summary><strong>&#9889; Recent GitHub Activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#114](https://github.com/steve1316/ok-czn-english/pull/114) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
-2. ℹ️ Labeled PR [#114](https://github.com/steve1316/ok-czn-english/pull/114) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
-3. 💪 Opened PR [#114](https://github.com/steve1316/ok-czn-english/pull/114) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
-4. ℹ️ Assigned PR [#114](https://github.com/steve1316/ok-czn-english/pull/114) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
-5. 🎉 Merged PR [#113](https://github.com/steve1316/ok-czn-english/pull/113) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
+1. 🎉 Merged PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
+2. ℹ️ Labeled PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
+3. ℹ️ Labeled PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
+4. 💪 Opened PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
+5. ℹ️ Assigned PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
 <!--END_SECTION:activity-->
 
 </details>
