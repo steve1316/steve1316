@@ -144,11 +144,11 @@
   <summary><strong>&#9889; Recent GitHub Activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
-2. ℹ️ Labeled PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
-3. ℹ️ Labeled PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
-4. 💪 Opened PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
-5. ℹ️ Assigned PR [#8](https://github.com/steve1316/FissureLens/pull/8) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
+1. 🎉 Merged PR [#512](https://github.com/steve1316/uma-android-automation/pull/512) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+2. ℹ️ Labeled PR [#512](https://github.com/steve1316/uma-android-automation/pull/512) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+3. ℹ️ Labeled PR [#512](https://github.com/steve1316/uma-android-automation/pull/512) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+4. ℹ️ Assigned PR [#512](https://github.com/steve1316/uma-android-automation/pull/512) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+5. 🎉 Merged PR [#10](https://github.com/steve1316/FissureLens/pull/10) in [steve1316/FissureLens](https://github.com/steve1316/FissureLens)
 <!--END_SECTION:activity-->
 
 </details>
