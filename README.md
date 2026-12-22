@@ -144,11 +144,11 @@
   <summary><strong>&#9889; Recent GitHub Activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#518](https://github.com/steve1316/uma-android-automation/pull/518) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
-2. ℹ️ Labeled PR [#518](https://github.com/steve1316/uma-android-automation/pull/518) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
-3. ℹ️ Labeled PR [#518](https://github.com/steve1316/uma-android-automation/pull/518) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
-4. 💪 Opened PR [#518](https://github.com/steve1316/uma-android-automation/pull/518) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
-5. ℹ️ Assigned PR [#518](https://github.com/steve1316/uma-android-automation/pull/518) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+1. 🎉 Merged PR [#41](https://github.com/steve1316/ok-ba-english/pull/41) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
+2. ℹ️ Labeled PR [#41](https://github.com/steve1316/ok-ba-english/pull/41) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
+3. 💪 Opened PR [#41](https://github.com/steve1316/ok-ba-english/pull/41) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
+4. ℹ️ Assigned PR [#41](https://github.com/steve1316/ok-ba-english/pull/41) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
+5. 🚀 Published release [Grandmasters support](https://github.com/steve1316/uma-android-automation/releases/tag/v6.0.0) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
 <!--END_SECTION:activity-->
 
 </details>
