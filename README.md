@@ -144,11 +144,11 @@
   <summary><strong>&#9889; Recent GitHub Activity</strong></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#47](https://github.com/steve1316/ok-ba-english/pull/47) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-2. ℹ️ Labeled PR [#47](https://github.com/steve1316/ok-ba-english/pull/47) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-3. ℹ️ Assigned PR [#47](https://github.com/steve1316/ok-ba-english/pull/47) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-4. 💪 Opened PR [#47](https://github.com/steve1316/ok-ba-english/pull/47) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
-5. 🎉 Merged PR [#129](https://github.com/steve1316/ok-czn-english/pull/129) in [steve1316/ok-czn-english](https://github.com/steve1316/ok-czn-english)
+1. 🚀 Published release [Event Boost option](https://github.com/steve1316/uma-android-automation/releases/tag/v6.0.1) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+2. 🗣 Commented on [#521](https://github.com/steve1316/uma-android-automation/pull/521#issuecomment-8264733662) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+3. ℹ️ Labeled PR [#521](https://github.com/steve1316/uma-android-automation/pull/521) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+4. ℹ️ Assigned PR [#521](https://github.com/steve1316/uma-android-automation/pull/521) in [steve1316/uma-android-automation](https://github.com/steve1316/uma-android-automation)
+5. 🎉 Merged PR [#47](https://github.com/steve1316/ok-ba-english/pull/47) in [steve1316/ok-ba-english](https://github.com/steve1316/ok-ba-english)
 <!--END_SECTION:activity-->
 
 </details>
